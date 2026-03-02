@@ -5,8 +5,8 @@ export class MateriasController {
     @Get()
     findall() {
         return [
-            { id: 1, nombre: 'mario', email: 'mario@gmail.com', departamento: 'matematicas' },
-            { id: 2, nombre: 'maria', email: 'maria@gmail.com', departamento: 'computacion' }
+            { id: 1, nombre: 'calculo i', departamento: 'matematicas' },
+            { id: 2, nombre: 'desarrollo web', departamento: 'computacion' }
         ];
     }
 
